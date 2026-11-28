@@ -1,3 +1,13 @@
+httpcore2 (2.10.0-1~vitex1) unstable; urgency=medium
+
+  * New upstream release 2.10.0 (no API change against 2.9.1; HTTP/2 and
+    SOCKS5 fixes). Required by httpx2 2.10.0 (httpcore2=={version} pin),
+    whose EventSource(max_event_size=...) python3-mcp 2.3.0 needs.
+
+  * debian/rules: export HATCH_METADATA_CLASSIFIERS_NO_VERIFY=1 (Python 3.15
+    classifier is unknown to trixie's trove-classifiers).
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Sat, 28 Nov 2026 17:16:25 +0100
+
 httpcore2 (2.9.1-1~vitex1) unstable; urgency=medium
 
   * New source package: httpcore2, Pydantic's actively-developed "v2"
