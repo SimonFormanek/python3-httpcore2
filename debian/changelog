@@ -1,4 +1,4 @@
-httpcore2 (2.10.0-1~vitex1) unstable; urgency=medium
+httpcore2 (2.10.0) unstable; urgency=medium
 
   * New upstream release 2.10.0 (no API change against 2.9.1; HTTP/2 and
     SOCKS5 fixes). Required by httpx2 2.10.0 (httpcore2=={version} pin),
@@ -8,7 +8,7 @@ httpcore2 (2.10.0-1~vitex1) unstable; urgency=medium
     classifier is unknown to trixie's trove-classifiers).
  -- Vítězslav Dvořák <info@vitexsoftware.cz>  Sat, 28 Nov 2026 17:16:25 +0100
 
-httpcore2 (2.9.1-1~vitex1) unstable; urgency=medium
+httpcore2 (2.9.1-1) unstable; urgency=medium
 
   * New source package: httpcore2, Pydantic's actively-developed "v2"
     rewrite of httpcore (installs its own top-level httpcore2 module,
